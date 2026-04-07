@@ -1,0 +1,37 @@
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash source ~/.bashrc
+
+cd ~/
+aws s3 cp s3://aws-tier3-snehal01/app-tier/ app-tier --recursive
+
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+source ~/.bashrc
+
+cd ~/
+aws s3 cp s3://aws-tier3-snehal01/app-tier/ app-tier --recursive
+
+cd ~/app-tier
+npm install
+pm2 start index.js
+
+database-1.czsqsaea6taa.eu-north-1.rds.amazonaws.com
+
+database-1.czsqsaea6taa.eu-north-1.rds.amazonaws.com
+
+mysql -h database-1.czsqsaea6taa.eu-north-1.rds.amazonaws.com -P 3306 -u admin -p
+
+
+
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+source ~/.bashrc
+nvm install 16
+nvm use 16
+
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+source ~/.bashrc
+nvm install 16
+nvm use 16
+
+cd ~/
+aws s3 cp s3://aws-tier3-snehal01/web-tier/ web-tier --recursive
+
+sudo aws s3 cp s3://aws-tier3-snehal01/nginx.conf .
